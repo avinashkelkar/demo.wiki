@@ -1,0 +1,17 @@
+# Objects and attributes
+Object will our table name and attributes will be table columns.
+
+Object : ****User****
+|Attributes|Details|
+|ID(PK)|User id column this will be auto generated|
+|NAME|User name|
+|ADDRESS|User address|
+|MOBILE_NUMBER(UK)|User mobile number|
+|EMAIL|User email id|
+|CREATED_ON|User details creation date|
+|UPDATED_ON|User details last updated date|
+|ALT_CONTACT_NUMBER|Users alternate contact number|
+
+2. Item (name, created date, updated date, unit(measureing))
+3. User_Item (Id, UserId(FK), ItemId(FK), frequency, active, quantity, start date)
+3. Service_History (ID, servicedate, qty, user_item_id(FK), udatedby, comment )
