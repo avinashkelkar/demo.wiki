@@ -1,9 +1,9 @@
 # Objects and attributes
 Object will our table name and attributes will be table columns.
 
-Object : ****User****
+Object : USER
 |Attributes|Details|
-|ID(PK)|User id column this will be auto generated|
+|ID(PK)|Id column this will be auto generated|
 |NAME|User name|
 |ADDRESS|User address|
 |MOBILE_NUMBER(UK)|User mobile number|
@@ -12,6 +12,29 @@ Object : ****User****
 |UPDATED_ON|User details last updated date|
 |ALT_CONTACT_NUMBER|Users alternate contact number|
 
-2. Item (name, created date, updated date, unit(measureing))
-3. User_Item (Id, UserId(FK), ItemId(FK), frequency, active, quantity, start date)
-3. Service_History (ID, servicedate, qty, user_item_id(FK), udatedby, comment )
+Object : ITEM
+|Attributes|Details|
+|ID(PK)|Id column this will be auto generated|
+|NAME| Item name|
+|CREATED_ON|Item details creation date|
+|UPDATED_ON|Item details last updated date|
+|UNIT|Item measuring unit|
+
+Object : USER_ITEM 
+|Attributes|Details|
+|ID(PK)|Id column this will be auto generated|
+|USER_ID(FK)|Key from User object|
+|ITEM_ID(FK)|Key from Item object|
+|FREQUENCY|Delivery frequency|
+|ACTIVE|Is user active or not|
+|QUANTITY|Item quantity for given frequency|
+|SERVICE_START_DATE|Date from which give frequency should start|
+
+Object : SERVICE_HISTORY
+|Attributes|Details|
+|ID(PK)|Id column this will be auto generated|
+|SERVICE_DATE|Date on which service is carried out|
+|SERVICED_QUANTITY|Serviced quantity on that day|
+|USER_ITEM_ID(FK)|Key from USER_ITEM object|
+|UPDATED_BY|Service entry updated by the user|
+|COMMENTS|User comments on that service|
