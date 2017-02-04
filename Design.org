@@ -38,3 +38,7 @@ Object : SERVICE_HISTORY
 |USER_ITEM_ID(FK)|Key from USER_ITEM object|
 |UPDATED_BY|Service entry updated by the user|
 |COMMENTS|User comments on that service|
+
+About Frequency attribute : 
++ Every Day/ Daily (Enum)
++ Every Two Day / Alternate (Enu)
